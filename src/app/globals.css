@@ -1,26 +1,186 @@
-@import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-heading: var(--font-geist-sans);
+
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+
+  --color-destructive: var(--destructive);
+
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --color-brand-orange: var(--brand-orange);
+  --color-brand-green: var(--brand-green);
+  --color-brand-light: var(--brand-light);
+
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+:root {
+  color-scheme: light;
+
+  /* Brand colors */
+  --brand-orange: #F77C11;
+  --brand-green: #108960;
+  --brand-light: #F5FAF7;
+
+  /* Main theme */
+  --background: #F5FAF7;
+  --foreground: #174735;
+
+  /* Cards */
+  --card: #FFFFFF;
+  --card-foreground: #174735;
+
+  /* Popovers and dropdowns */
+  --popover: #FFFFFF;
+  --popover-foreground: #174735;
+
+  /* Primary - Orange */
+  --primary: #F77C11;
+  --primary-foreground: #FFFFFF;
+
+  /* Secondary - Green */
+  --secondary: #108960;
+  --secondary-foreground: #FFFFFF;
+
+  /* Muted */
+  --muted: #EAF3EE;
+  --muted-foreground: #668174;
+
+  /* Accent */
+  --accent: #FFF0E2;
+  --accent-foreground: #C45B08;
+
+  /* States */
+  --destructive: #DC2626;
+
+  /* Borders and inputs */
+  --border: #DCEAE2;
+  --input: #DCEAE2;
+  --ring: #F77C11;
+
+  /* Charts */
+  --chart-1: #F77C11;
+  --chart-2: #108960;
+  --chart-3: #4DAB82;
+  --chart-4: #F5A45F;
+  --chart-5: #174735;
+
+  --radius: 0.75rem;
+
+  /* Sidebar */
+  --sidebar: #FFFFFF;
+  --sidebar-foreground: #174735;
+  --sidebar-primary: #108960;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #EAF3EE;
+  --sidebar-accent-foreground: #108960;
+  --sidebar-border: #DCEAE2;
+  --sidebar-ring: #F77C11;
+}
+
+/* Prevent system dark mode from making the application black */
+.dark {
+  color-scheme: light;
+
+  --background: #F5FAF7;
+  --foreground: #174735;
+
+  --card: #FFFFFF;
+  --card-foreground: #174735;
+
+  --popover: #FFFFFF;
+  --popover-foreground: #174735;
+
+  --primary: #F77C11;
+  --primary-foreground: #FFFFFF;
+
+  --secondary: #108960;
+  --secondary-foreground: #FFFFFF;
+
+  --muted: #EAF3EE;
+  --muted-foreground: #668174;
+
+  --accent: #FFF0E2;
+  --accent-foreground: #C45B08;
+
+  --destructive: #DC2626;
+
+  --border: #DCEAE2;
+  --input: #DCEAE2;
+  --ring: #F77C11;
+
+  --sidebar: #FFFFFF;
+  --sidebar-foreground: #174735;
+  --sidebar-primary: #108960;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #EAF3EE;
+  --sidebar-accent-foreground: #108960;
+  --sidebar-border: #DCEAE2;
+  --sidebar-ring: #F77C11;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
   }
-}
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  html {
+    @apply font-sans;
+    color-scheme: light;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    min-height: 100vh;
+  }
+
+  button,
+  a {
+    -webkit-tap-highlight-color: transparent;
+  }
 }
