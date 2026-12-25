@@ -10,10 +10,10 @@ import {
 
 import { usePathname, useRouter } from "next/navigation";
 
-import { authApi } from "../api/auth.api";
+import { authApi } from "../api/admin-panel/auth.api";
 import { tokenStore } from "./token-store";
 
-import type { AdminLoginInput, AdminUser } from "@/features/auth/types/auth.types";
+import type { AdminLoginInput, AdminUser } from "@/features/admin-panel/auth/types/auth.types";
 
 interface AdminAuthContextType {
   user: AdminUser | null;

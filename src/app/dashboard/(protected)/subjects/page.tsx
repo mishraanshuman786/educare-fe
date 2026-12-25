@@ -8,14 +8,14 @@ import {
   useCreateSubject,
   useUpdateSubject,
   useUpdateSubjectStatus,
-} from "@/features/subjects/hooks/use-subjects";
+} from "@/features/admin-panel/subjects/hooks/use-subjects";
 
-import type { Subject } from "@/features/subjects/types/subject.types";
+import type { Subject } from "@/features/admin-panel/subjects/types/subject.types";
 
-import { SubjectPageHeader } from "@/features/subjects/components/subject-page-header";
-import { SubjectSummary } from "@/features/subjects/components/subject-summary";
-import { SubjectTable } from "@/features/subjects/components/subject-table";
-import { SubjectFormDialog } from "@/features/subjects/components/subject-form-dialog";
+import { SubjectPageHeader } from "@/features/admin-panel/subjects/components/subject-page-header";
+import { SubjectSummary } from "@/features/admin-panel/subjects/components/subject-summary";
+import { SubjectTable } from "@/features/admin-panel/subjects/components/subject-table";
+import { SubjectFormDialog } from "@/features/admin-panel/subjects/components/subject-form-dialog";
 
 const PAGE_SIZE = 10;
 

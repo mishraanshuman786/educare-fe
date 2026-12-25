@@ -9,14 +9,14 @@ import {
   useCreateCategory,
   useUpdateCategory,
   useUpdateCategoryStatus,
-} from "@/features/categories/hooks/use-categories";
+} from "@/features/admin-panel/categories/hooks/use-categories";
 
-import type { Category } from "@/features/categories/types/category.types";
+import type { Category } from "@/features/admin-panel/categories/types/category.types";
 
-import { CategoryPageHeader } from "@/features/categories/components/category-page-header";
-import { CategorySummary } from "@/features/categories/components/category-summary";
-import { CategoryTable } from "@/features/categories/components/category-table";
-import { CategoryFormDialog } from "@/features/categories/components/category-form-dialog";
+import { CategoryPageHeader } from "@/features/admin-panel/categories/components/category-page-header";
+import { CategorySummary } from "@/features/admin-panel/categories/components/category-summary";
+import { CategoryTable } from "@/features/admin-panel/categories/components/category-table";
+import { CategoryFormDialog } from "@/features/admin-panel/categories/components/category-form-dialog";
 
 const PAGE_SIZE = 10;
 

@@ -1,6 +1,6 @@
 import { Suspense } from "react";
 
-import { AdminLoginForm } from "@/features/auth/components/admin-login-form";
+import { AdminLoginForm } from "@/features/admin-panel/auth/components/admin-login-form";
 import { LoadingScreen } from "@/components/shared/loading-screen";
 
 export default function DashboardLoginPage() {

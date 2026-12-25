@@ -1,7 +1,7 @@
 import { AdminSidebar } from "./admin-sidebar";
 import { AdminHeader } from "./admin-header";
 
-import { AdminGuard } from "@/features/auth/components/admin-guard";
+import { AdminGuard } from "@/features/admin-panel/auth/components/admin-guard";
 
 export function AdminShell({
   children,

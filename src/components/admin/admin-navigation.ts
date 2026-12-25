@@ -6,6 +6,7 @@ import {
   Settings,
   Layers,
   ClipboardList,
+  UserCog,
 } from "lucide-react";
 
 export const adminNavigation = [
@@ -46,6 +47,11 @@ export const adminNavigation = [
         label: "Teachers",
         href: "/dashboard/teachers",
         icon: ClipboardList,
+      },
+      {
+        label: "Operations Users",
+        href: "/dashboard/operations-users",
+        icon: UserCog,
       },
     ],
   },

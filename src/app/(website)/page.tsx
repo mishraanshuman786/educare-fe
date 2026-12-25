@@ -4,6 +4,8 @@ import {
   BookOpen,
   GraduationCap,
   Users,
+  ShieldCheck,
+  BriefcaseBusiness,
 } from "lucide-react";
 
 const features = [
@@ -39,24 +41,25 @@ export default function HomePage() {
             </h1>
 
             <p className="mt-6 max-w-lg text-lg leading-8 text-muted-foreground">
-              Discover learning opportunities, connect with
-              educators and take the next step in your career.
+              Discover learning opportunities, connect with educators and take
+              the next step in your career.
             </p>
 
-            <div className="mt-8 flex flex-wrap gap-4">
+            <div className="flex flex-wrap items-center gap-3">
               <Link
-                href="/courses"
-                className="inline-flex items-center gap-2 rounded-lg bg-primary px-6 py-3 font-medium text-primary-foreground"
+                href="/dashboard/login"
+                className="inline-flex items-center gap-2 rounded-lg border bg-background px-4 py-2.5 text-sm font-medium transition-colors hover:bg-muted"
               >
-                Explore Courses
-                <ArrowRight className="h-4 w-4" />
+                <ShieldCheck className="h-4 w-4" />
+                Admin Login
               </Link>
 
               <Link
-                href="/about"
-                className="rounded-lg border bg-background px-6 py-3 font-medium"
+                href="/operations/login"
+                className="inline-flex items-center gap-2 rounded-lg bg-primary px-4 py-2.5 text-sm font-medium text-primary-foreground transition-colors hover:opacity-90"
               >
-                Learn More
+                <BriefcaseBusiness className="h-4 w-4" />
+                Operations Login
               </Link>
             </div>
           </div>
@@ -71,9 +74,7 @@ export default function HomePage() {
 
       <section className="mx-auto max-w-7xl px-5 py-20">
         <div className="mx-auto mb-12 max-w-2xl text-center">
-          <h2 className="text-3xl font-bold">
-            Everything you need to grow
-          </h2>
+          <h2 className="text-3xl font-bold">Everything you need to grow</h2>
 
           <p className="mt-3 text-muted-foreground">
             A platform connecting students, teachers and job seekers.
@@ -93,9 +94,7 @@ export default function HomePage() {
                   <Icon className="h-6 w-6" />
                 </div>
 
-                <h3 className="text-lg font-semibold">
-                  {feature.title}
-                </h3>
+                <h3 className="text-lg font-semibold">{feature.title}</h3>
 
                 <p className="mt-2 text-sm leading-6 text-muted-foreground">
                   {feature.description}
@@ -105,6 +104,8 @@ export default function HomePage() {
           })}
         </div>
       </section>
+
+    
     </div>
   );
 }

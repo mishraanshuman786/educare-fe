@@ -9,16 +9,16 @@ import {
   useCreateCourse,
   useUpdateCourse,
   useUpdateCourseStatus,
-} from "@/features/courses/hooks/use-courses";
+} from "@/features/admin-panel/courses/hooks/use-courses";
 
-import { useCategories } from "@/features/categories/hooks/use-categories";
+import { useCategories } from "@/features/admin-panel/categories/hooks/use-categories";
 
-import type { Course } from "@/features/courses/types/course.types";
+import type { Course } from "@/features/admin-panel/courses/types/course.types";
 
-import { CoursePageHeader } from "@/features/courses/components/course.page-header";
-import { CourseSummary } from "@/features/courses/components/course-summary";
-import { CourseTable } from "@/features/courses/components/course-table";
-import { CourseFormDialog } from "@/features/courses/components/course-form-dialog";
+import { CoursePageHeader } from "@/features/admin-panel/courses/components/course.page-header";
+import { CourseSummary } from "@/features/admin-panel/courses/components/course-summary";
+import { CourseTable } from "@/features/admin-panel/courses/components/course-table";
+import { CourseFormDialog } from "@/features/admin-panel/courses/components/course-form-dialog";
 
 const PAGE_SIZE = 10;
 
